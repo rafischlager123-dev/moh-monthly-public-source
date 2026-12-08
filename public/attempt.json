@@ -1,9 +1,9 @@
 {
   "schema": "public-moh-source-attempt-v1",
   "state": "Held",
-  "runId": "47794372641",
-  "codeCommit": "cfb76bae2bfbfbf33af6a77ec308a38e19b8dece",
-  "completedAt": "2026-12-07T09:55:15.911Z",
+  "runId": "48054017738",
+  "codeCommit": "b6fa3e5f9d9ab10c824384533a963a03c78b6473",
+  "completedAt": "2026-12-08T11:54:54.522Z",
   "packageSha256": null,
   "reason": "Source collection or publication failed; retain the last good package and retry",
   "companyWorkbookAccess": false,
